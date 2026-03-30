@@ -29,7 +29,7 @@ The project was developed using the **C programming language** and focuses on si
 
 ---
 
-## أهمية المشروع (Importance)
+## Importance of this Project
 
 This project provides a **practical understanding** of:
 - Data storage in secondary memory
